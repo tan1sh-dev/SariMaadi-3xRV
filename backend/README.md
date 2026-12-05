@@ -10,7 +10,7 @@ cloudflared tunnel --url http://localhost:8000   # HTTPS link for phones (camera
 ```
 Tests: `python -m pytest backend/tests -q` (Gemini off; runs the full loop and the three fakes).
 
-Env options: `AI_OFFLINE=1` skips Gemini; `GEMINI_MODEL` (default `gemini-flash-latest`); `DEMO_RAIN_MM` forces the forecast.
+Env options: `AI_OFFLINE=1` skips Gemini; `GEMINI_MODEL` (default `gemini-2.5-flash`); `DEMO_RAIN_MM` forces the forecast.
 
 ## Proof-of-fix pipeline (`POST /api/jobs/{id}/after`)
 | Layer | Code | Rejects |

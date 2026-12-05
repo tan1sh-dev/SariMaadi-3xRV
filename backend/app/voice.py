@@ -42,7 +42,7 @@ def _gemini_audio(wav: bytes) -> dict | None:
         from google.genai import types
         client = genai.Client(api_key=os.environ["GEMINI_API_KEY"], http_options=types.HttpOptions(timeout=15000))
         r = client.models.generate_content(
-            model=os.getenv("GEMINI_MODEL", "gemini-flash-latest"),
+            model=os.getenv("GEMINI_MODEL", "gemini-2.5-flash"),
             contents=[types.Part.from_bytes(data=wav, mime_type="audio/wav"),
                       "Transcribe this civic complaint voice note and translate it to English. Return JSON "
                       "{\"text_en\": str, \"text_original\": str, \"lang\": BCP-47 code}."],

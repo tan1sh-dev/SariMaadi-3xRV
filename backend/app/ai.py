@@ -30,6 +30,11 @@ def warm_up() -> None:
     try:
         import numpy as np
         _model().predict(np.zeros((320, 320, 3), dtype="uint8"), verbose=False)
+        import tempfile
+        from PIL import Image
+        p = Path(tempfile.gettempdir()) / "sarimaadi_warm.jpg"
+        Image.new("RGB", (64, 64), "grey").save(p)
+        _gemini([str(p)], 'Return JSON {"ok": true}', timeout=20)
     except Exception:
         pass
 
@@ -44,7 +49,17 @@ def detect(path: str, conf: float = 0.35) -> list[dict]:
         return []
 
 
-def _gemini(parts: list, prompt: str, timeout: float = 8) -> dict | None:
+def _small_jpeg(path: str, side: int = 1024) -> bytes:
+    import io
+    from PIL import Image, ImageOps
+    img = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
+    img.thumbnail((side, side))
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", quality=85)
+    return buf.getvalue()
+
+
+def _gemini(parts: list, prompt: str, timeout: float = 12) -> dict | None:
     """Call Gemini with images + prompt, JSON out. None on any failure or when offline."""
     global _client
     if os.getenv("AI_OFFLINE") == "1" or not os.getenv("GEMINI_API_KEY"):
@@ -55,11 +70,14 @@ def _gemini(parts: list, prompt: str, timeout: float = 8) -> dict | None:
         if _client is None:
             _client = genai.Client(api_key=os.environ["GEMINI_API_KEY"],
                                    http_options=types.HttpOptions(timeout=int(timeout * 1000)))
-        contents = [types.Part.from_bytes(data=Path(p).read_bytes(), mime_type="image/jpeg") for p in parts]
+        contents = [types.Part.from_bytes(data=_small_jpeg(p), mime_type="image/jpeg") for p in parts]
         cfg = types.GenerateContentConfig(response_mime_type="application/json", temperature=0)
-        fut = _pool.submit(_client.models.generate_content, model=os.getenv("GEMINI_MODEL", "gemini-flash-latest"),
+        fut = _pool.submit(_client.models.generate_content, model=os.getenv("GEMINI_MODEL", "gemini-2.5-flash"),
                            contents=contents + [prompt], config=cfg)
-        return json.loads(fut.result(timeout=timeout + 1).text)
+        out = json.loads(fut.result(timeout=timeout + 1).text)
+        if isinstance(out, list):
+            out = next((o for o in out if isinstance(o, dict)), None)
+        return out if isinstance(out, dict) else None
     except Exception:
         return None
 
