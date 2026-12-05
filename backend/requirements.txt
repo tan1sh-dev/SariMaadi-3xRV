@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+ultralytics
+google-genai
+imagehash
+opencv-python
+ortools
+pillow
+numpy
+httpx
+python-dotenv
+pdfplumber
+pytest

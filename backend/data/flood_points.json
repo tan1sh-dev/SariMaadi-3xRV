@@ -1,0 +1,1270 @@
+{
+ "source": "https://citizenmatters.in/wp-content/uploads/2020/06/SWD-Vul-lat-long-details-18.5.2020-1.pdf",
+ "note": "BBMP SWD vulnerable locations, list for 2020-21 (18 May 2020)",
+ "points": [
+  {
+   "name": "Nanada gokula",
+   "zone": "East Zone",
+   "level": "severe",
+   "lat": 13.0436111,
+   "lng": 77.6280556,
+   "buffer_m": 150
+  },
+  {
+   "name": "HRBR Lyt.",
+   "zone": "East Zone",
+   "level": "severe",
+   "lat": 13.0188889,
+   "lng": 77.6347222,
+   "buffer_m": 150
+  },
+  {
+   "name": "HBR Lyt.",
+   "zone": "East Zone",
+   "level": "severe",
+   "lat": 13.0391667,
+   "lng": 77.6380556,
+   "buffer_m": 200
+  },
+  {
+   "name": "Veerannapalya",
+   "zone": "East Zone",
+   "level": "severe",
+   "lat": 13.0411111,
+   "lng": 77.6122222,
+   "buffer_m": 150
+  },
+  {
+   "name": "Broadway road junction",
+   "zone": "East Zone",
+   "level": "severe",
+   "lat": 12.9863889,
+   "lng": 77.6041667,
+   "buffer_m": 100
+  },
+  {
+   "name": "Armstrong road junction in Shivajinagr",
+   "zone": "East Zone",
+   "level": "moderate",
+   "lat": 12.9863889,
+   "lng": 77.6102778,
+   "buffer_m": 150
+  },
+  {
+   "name": "MV garden & Murphy market",
+   "zone": "East Zone",
+   "level": "moderate",
+   "lat": 12.9783333,
+   "lng": 77.6272222,
+   "buffer_m": 100
+  },
+  {
+   "name": "Jougupalya in Ulsoor",
+   "zone": "East Zone",
+   "level": "moderate",
+   "lat": 12.9716667,
+   "lng": 77.6333333,
+   "buffer_m": 150
+  },
+  {
+   "name": "Cambridge layout (Near Jogupalya)",
+   "zone": "East Zone",
+   "level": "moderate",
+   "lat": 12.9708333,
+   "lng": 77.6336111,
+   "buffer_m": 150
+  },
+  {
+   "name": "Kalyananagar",
+   "zone": "East Zone",
+   "level": "moderate",
+   "lat": 13.0088889,
+   "lng": 77.6369444,
+   "buffer_m": 200
+  },
+  {
+   "name": "BDA Layout in ward ni 113 Konena Agrahara",
+   "zone": "East Zone",
+   "level": "moderate",
+   "lat": 12.8608333,
+   "lng": 77.6577778,
+   "buffer_m": 150
+  },
+  {
+   "name": "Railway parallel road Sadanadanagar",
+   "zone": "East Zone",
+   "level": "moderate",
+   "lat": 12.9947222,
+   "lng": 77.6588889,
+   "buffer_m": 150
+  },
+  {
+   "name": "A Block in ward no.20 of Hebbal constituency.",
+   "zone": "East Zone",
+   "level": "moderate",
+   "lat": 13.0333333,
+   "lng": 77.5902778,
+   "buffer_m": 180
+  },
+  {
+   "name": "and railway track) in ward no.18 of Hebbal",
+   "zone": "East Zone",
+   "level": "moderate",
+   "lat": 13.0466667,
+   "lng": 77.5708333,
+   "buffer_m": 180
+  },
+  {
+   "name": "Binnymill Road Ward No 120 near belimath",
+   "zone": "West Zone",
+   "level": "severe",
+   "lat": 12.9765972,
+   "lng": 77.5673472,
+   "buffer_m": 100
+  },
+  {
+   "name": "K P Agrahara 7th Cross Road Ward No 121",
+   "zone": "West Zone",
+   "level": "severe",
+   "lat": 12.9726194,
+   "lng": 77.5628833,
+   "buffer_m": 100
+  },
+  {
+   "name": "Near Mantri Mall bridge in ward no-94",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9913278,
+   "lng": 77.5705639,
+   "buffer_m": 100
+  },
+  {
+   "name": "Gopalpura area drain v-108 in ward no 121",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9752167,
+   "lng": 77.5604167,
+   "buffer_m": 100
+  },
+  {
+   "name": "Sandeep bar in ward no-75",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.0035667,
+   "lng": 77.5290472,
+   "buffer_m": 50
+  },
+  {
+   "name": "Kemegowda bridge in ward no 74/75",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.0041167,
+   "lng": 77.5294917,
+   "buffer_m": 50
+  },
+  {
+   "name": "17th and 19th main in kamalanagar in ward-75",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.004175,
+   "lng": 77.5293167,
+   "buffer_m": 50
+  },
+  {
+   "name": "40-vent bridge in ward no-75",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.0044056,
+   "lng": 77.5290944,
+   "buffer_m": 100
+  },
+  {
+   "name": "near ward office 43 ( circular road) drain v-205",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.0095111,
+   "lng": 77.5355278,
+   "buffer_m": 50
+  },
+  {
+   "name": "junction of v-200 & v-202 in ward no. -43/75.",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.0058639,
+   "lng": 77.5300417,
+   "buffer_m": 50
+  },
+  {
+   "name": "Guttahalli Circle, Malleshwaram.",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9974139,
+   "lng": 77.5780417,
+   "buffer_m": 50
+  },
+  {
+   "name": "Gandi Statue, Vokkalipuram.",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.98345,
+   "lng": 77.565525,
+   "buffer_m": 100
+  },
+  {
+   "name": "Gopalpuram inward No-98.",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9752167,
+   "lng": 77.5604167,
+   "buffer_m": 100
+  },
+  {
+   "name": "Link Road, Malleshwaram.",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9960139,
+   "lng": 77.5733833,
+   "buffer_m": 50
+  },
+  {
+   "name": "Back of presidency school in ward no. -44",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.0095111,
+   "lng": 77.5355278,
+   "buffer_m": 50
+  },
+  {
+   "name": "3rd circular road nandhini layout ward no-44",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.0095111,
+   "lng": 77.5355278,
+   "buffer_m": 100
+  },
+  {
+   "name": "Near bescom office mattikere in ward no. -36",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.0367361,
+   "lng": 77.5567056,
+   "buffer_m": 100
+  },
+  {
+   "name": "near yashavanthpur TTMC in ward no. -45",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.0250306,
+   "lng": 77.534025,
+   "buffer_m": 50
+  },
+  {
+   "name": "1st main road bridge down stream in ward no-74",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 13.001,
+   "lng": 77.5278778,
+   "buffer_m": 50
+  },
+  {
+   "name": "NGEF Layout in ward no.128",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9590583,
+   "lng": 77.5085389,
+   "buffer_m": 100
+  },
+  {
+   "name": "Kalyan Nagar , Moodalapalya, Ward 127",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9711694,
+   "lng": 77.5186556,
+   "buffer_m": 50
+  },
+  {
+   "name": "Netaji Nagara in ward no.120 KP Agrahara",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9764556,
+   "lng": 77.5621028,
+   "buffer_m": 100
+  },
+  {
+   "name": "Nagamma nagara Near binny mill road",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.98,
+   "lng": 77.5697722,
+   "buffer_m": 50
+  },
+  {
+   "name": "Netaji ground & Saneguruvanalli, Ward 100",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9908722,
+   "lng": 77.54405,
+   "buffer_m": 100
+  },
+  {
+   "name": "Prakashnagar Near mudalayar Choultry",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9934833,
+   "lng": 77.5571667,
+   "buffer_m": 100
+  },
+  {
+   "name": "Nayandahalli ward.131 and near Railway track",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9446528,
+   "lng": 77.5255861,
+   "buffer_m": 50
+  },
+  {
+   "name": "Siddartha Nagar, Cheluvadipalya Ward 138",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9653167,
+   "lng": 77.566525,
+   "buffer_m": 100
+  },
+  {
+   "name": "Chamarajapet Ward 140",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9570389,
+   "lng": 77.5620833,
+   "buffer_m": 100
+  },
+  {
+   "name": "Nari Halla, Ward 141",
+   "zone": "West Zone",
+   "level": "moderate",
+   "lat": 12.9572417,
+   "lng": 77.5686806,
+   "buffer_m": 100
+  },
+  {
+   "name": "Sri Galianjaneya swamy temple, Mysore road",
+   "zone": "South Zone",
+   "level": "severe",
+   "lat": 12.9530351,
+   "lng": 77.5412528,
+   "buffer_m": 70
+  },
+  {
+   "name": "Nayandahalli Junction, Mysore road",
+   "zone": "South Zone",
+   "level": "severe",
+   "lat": 12.9454803,
+   "lng": 77.5289368,
+   "buffer_m": 80
+  },
+  {
+   "name": "Kavika Bridge to Nice road bridge",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9505685,
+   "lng": 77.5385974,
+   "buffer_m": 60
+  },
+  {
+   "name": "Manuvana, Pipeline road",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9737296,
+   "lng": 77.5466514,
+   "buffer_m": 30
+  },
+  {
+   "name": "Ranganatha Colony in W 158",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9453019,
+   "lng": 77.5350696,
+   "buffer_m": 70
+  },
+  {
+   "name": "Hosaguddadahalli, Bapujinagara",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9563166,
+   "lng": 77.5425798,
+   "buffer_m": 50
+  },
+  {
+   "name": "Hosakere halli, near D'souza Nagara",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9320232,
+   "lng": 77.5353228,
+   "buffer_m": 40
+  },
+  {
+   "name": "Near Dattarthraya Temple, Hosakerehalli",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9246956,
+   "lng": 77.53913325,
+   "buffer_m": 50
+  },
+  {
+   "name": "due Rsd work and Choked Rsd and shoulder",
+   "zone": "South Zone",
+   "level": "severe",
+   "lat": 12.9368889,
+   "lng": 77.6264167,
+   "buffer_m": 500
+  },
+  {
+   "name": "Magrath road and brigade road junction",
+   "zone": "South Zone",
+   "level": "severe",
+   "lat": 12.9706111,
+   "lng": 77.6096667,
+   "buffer_m": 100
+  },
+  {
+   "name": "Anepalya Gajendranagar SWD surroundings",
+   "zone": "South Zone",
+   "level": "severe",
+   "lat": 12.9519444,
+   "lng": 77.6059444,
+   "buffer_m": 200
+  },
+  {
+   "name": "Kumbargundi lead off drains",
+   "zone": "South Zone",
+   "level": "severe",
+   "lat": 12.9624167,
+   "lng": 77.5839722,
+   "buffer_m": 100
+  },
+  {
+   "name": "Siddpaura gate",
+   "zone": "South Zone",
+   "level": "severe",
+   "lat": 12.9463056,
+   "lng": 77.5896389,
+   "buffer_m": 50
+  },
+  {
+   "name": "Wilson garden PWD quarters",
+   "zone": "South Zone",
+   "level": "severe",
+   "lat": 12.9529722,
+   "lng": 77.5968333,
+   "buffer_m": 100
+  },
+  {
+   "name": "Palm grove road",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9637222,
+   "lng": 77.6146389,
+   "buffer_m": 20
+  },
+  {
+   "name": "JK Pura",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9511667,
+   "lng": 77.599,
+   "buffer_m": 15
+  },
+  {
+   "name": "Micheal church",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9561389,
+   "lng": 77.5970278,
+   "buffer_m": 10
+  },
+  {
+   "name": "Gulbarga Calony RBI extension.",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9319167,
+   "lng": 77.5939167,
+   "buffer_m": 25
+  },
+  {
+   "name": "Anepalya junction",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.951,
+   "lng": 77.6056111,
+   "buffer_m": 75
+  },
+  {
+   "name": "Kumbaragundi",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9621111,
+   "lng": 77.5828056,
+   "buffer_m": 25
+  },
+  {
+   "name": "Byrasandara Fire station",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9329444,
+   "lng": 77.5889722,
+   "buffer_m": 15
+  },
+  {
+   "name": "Osaman Khan Road Near KR Market",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.963,
+   "lng": 77.5798056,
+   "buffer_m": 25
+  },
+  {
+   "name": "BTM layout",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.91575,
+   "lng": 77.61675,
+   "buffer_m": 50
+  },
+  {
+   "name": "RV Teachers College",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9435833,
+   "lng": 77.5814722,
+   "buffer_m": 10
+  },
+  {
+   "name": "Tavarkere Main road.",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9249444,
+   "lng": 77.6090278,
+   "buffer_m": 20
+  },
+  {
+   "name": "Silk Board junction",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9171944,
+   "lng": 77.6227222,
+   "buffer_m": 100
+  },
+  {
+   "name": "Navoduya Layout",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9140556,
+   "lng": 77.5749167,
+   "buffer_m": 100
+  },
+  {
+   "name": "RAJENDRA NAGARA slum opp kpwd quarters",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9478611,
+   "lng": 77.6191944,
+   "buffer_m": 50
+  },
+  {
+   "name": "Ejipura opp army land",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9503889,
+   "lng": 77.6258889,
+   "buffer_m": 25
+  },
+  {
+   "name": "Ejpura ashwini layout",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9386389,
+   "lng": 77.62875,
+   "buffer_m": 50
+  },
+  {
+   "name": "ST BED KORAMANGALA",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9347222,
+   "lng": 77.6301389,
+   "buffer_m": 50
+  },
+  {
+   "name": "Koramangala 4 th block",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.9338056,
+   "lng": 77.6303889,
+   "buffer_m": 500
+  },
+  {
+   "name": "Gurappanapalya banneragatta main road",
+   "zone": "South Zone",
+   "level": "moderate",
+   "lat": 12.923,
+   "lng": 77.6004444,
+   "buffer_m": 50
+  },
+  {
+   "name": "Kariyannapalya Bridge over flowed ORR",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 13.0436111,
+   "lng": 77.6002778,
+   "buffer_m": 700
+  },
+  {
+   "name": "Lbs nagar Yelahanka",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 13.0925,
+   "lng": 77.5936111,
+   "buffer_m": 300
+  },
+  {
+   "name": "TATA nagar 8th cross, inward no.8",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.055,
+   "lng": 77.5716667,
+   "buffer_m": 300
+  },
+  {
+   "name": "Thindlu to doddabommasandra tank. In ward no.9",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.0691667,
+   "lng": 77.5627778,
+   "buffer_m": 500
+  },
+  {
+   "name": "Kondappa layout in Ward no.2",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.1102778,
+   "lng": 77.5933333,
+   "buffer_m": 300
+  },
+  {
+   "name": "Sarjapuraroad",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 12.73142,
+   "lng": 77.727188,
+   "buffer_m": 50
+  },
+  {
+   "name": "Gunjur",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 12.92109,
+   "lng": 77.732498,
+   "buffer_m": 50
+  },
+  {
+   "name": "Varthur",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 12.95694,
+   "lng": 77.735939,
+   "buffer_m": 50
+  },
+  {
+   "name": "Panathur",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 12.936355,
+   "lng": 77.705013,
+   "buffer_m": 50
+  },
+  {
+   "name": "Balagere",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 12.938932,
+   "lng": 77.723178,
+   "buffer_m": 50
+  },
+  {
+   "name": "Hoodi",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 12.992015,
+   "lng": 77.718137,
+   "buffer_m": 50
+  },
+  {
+   "name": "Pattandur agrahara",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.978889,
+   "lng": 77.733753,
+   "buffer_m": 50
+  },
+  {
+   "name": "Ddoddenakundi near gururaja layout",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.969066,
+   "lng": 77.692178,
+   "buffer_m": 50
+  },
+  {
+   "name": "Maheshwari nagar",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.99492,
+   "lng": 77.692871,
+   "buffer_m": 50
+  },
+  {
+   "name": "Bellandur",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.926464,
+   "lng": 77.678116,
+   "buffer_m": 50
+  },
+  {
+   "name": "S G R dental college",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.949943,
+   "lng": 77.700679,
+   "buffer_m": 50
+  },
+  {
+   "name": "varthur columbia asia hospital",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.014108,
+   "lng": 77.556049,
+   "buffer_m": 50
+  },
+  {
+   "name": "varthur police station",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.938078,
+   "lng": 77.746844,
+   "buffer_m": 50
+  },
+  {
+   "name": "Ramagondanahalli",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.112929,
+   "lng": 77.556933,
+   "buffer_m": 50
+  },
+  {
+   "name": "Vinayaka layout orr",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.949595,
+   "lng": 77.487694,
+   "buffer_m": 50
+  },
+  {
+   "name": "Beml layout",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.911066,
+   "lng": 77.512709,
+   "buffer_m": 50
+  },
+  {
+   "name": "Deepa nursing home",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.955021,
+   "lng": 77.690549,
+   "buffer_m": 50
+  },
+  {
+   "name": "Nellurahalli",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.9693,
+   "lng": 77.736686,
+   "buffer_m": 50
+  },
+  {
+   "name": "Thubarahalli",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.955652,
+   "lng": 77.720545,
+   "buffer_m": 50
+  },
+  {
+   "name": "Pai Layout",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 12.9902778,
+   "lng": 77.6683333,
+   "buffer_m": 100
+  },
+  {
+   "name": "Ambedkar Nagar near Ramamurthy Nagar.",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 13.0108333,
+   "lng": 77.6813889,
+   "buffer_m": 200
+  },
+  {
+   "name": "RR layout & Ambedkar Nagar",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 13.0066667,
+   "lng": 77.6722222,
+   "buffer_m": 150
+  },
+  {
+   "name": "Vaddera Palya (Railway track)",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 13.0427778,
+   "lng": 77.6447222,
+   "buffer_m": 300
+  },
+  {
+   "name": "Talakaveri layout",
+   "zone": "Yelahanka Zone",
+   "level": "severe",
+   "lat": 12.9663889,
+   "lng": 77.6827778,
+   "buffer_m": 150
+  },
+  {
+   "name": "ITI Layout",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.0105556,
+   "lng": 77.6802778,
+   "buffer_m": 150
+  },
+  {
+   "name": "Koudenahalli (Ramamurthy Nagar main road)",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.0113889,
+   "lng": 77.6791667,
+   "buffer_m": 200
+  },
+  {
+   "name": "Hoysala nagar in Hormavu",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.0186111,
+   "lng": 77.6655556,
+   "buffer_m": 250
+  },
+  {
+   "name": "Devasandra(Nethravathi Badavane)",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.0066667,
+   "lng": 77.6963889,
+   "buffer_m": 200
+  },
+  {
+   "name": "Shivaganga layout",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 12.9888889,
+   "lng": 77.6902778,
+   "buffer_m": 250
+  },
+  {
+   "name": "NRI layout",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.0127778,
+   "lng": 77.6788889,
+   "buffer_m": 200
+  },
+  {
+   "name": "Richi's Garden",
+   "zone": "Yelahanka Zone",
+   "level": "moderate",
+   "lat": 13.0366667,
+   "lng": 77.6811111,
+   "buffer_m": 150
+  },
+  {
+   "name": "NS palya RSD not desilted from 3 years",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.904903,
+   "lng": 77.603036,
+   "buffer_m": 100
+  },
+  {
+   "name": "HSR sector 2 Garden layout RSD blocked",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.909073,
+   "lng": 77.644933,
+   "buffer_m": 100
+  },
+  {
+   "name": "Garebhavipalya NH service road junction",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.900922,
+   "lng": 77.633121,
+   "buffer_m": 100
+  },
+  {
+   "name": "BDA layout Hulimavu",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.880518,
+   "lng": 77.603987,
+   "buffer_m": 100
+  },
+  {
+   "name": "Kempamma layout RSD Arekere",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.880586,
+   "lng": 77.604415,
+   "buffer_m": 200
+  },
+  {
+   "name": "Someshwara layout Arekere",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.879969,
+   "lng": 77.604051,
+   "buffer_m": 100
+  },
+  {
+   "name": "Anugraha layout RSD phase 1",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.901886,
+   "lng": 77.611262,
+   "buffer_m": 250
+  },
+  {
+   "name": "Doddakanneli",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.897817,
+   "lng": 77.692907,
+   "buffer_m": 200
+  },
+  {
+   "name": "singasandra Country club road ward 191",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.878907,
+   "lng": 77.637418,
+   "buffer_m": 100
+  },
+  {
+   "name": "HSR layout 9th and 5th main",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.911655,
+   "lng": 77.632402,
+   "buffer_m": 200
+  },
+  {
+   "name": "Oxford college NH Junction",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.90136,
+   "lng": 77.631443,
+   "buffer_m": 300
+  },
+  {
+   "name": "Hongasandara Ambedkar Nagar",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.904782,
+   "lng": 77.626758,
+   "buffer_m": 300
+  },
+  {
+   "name": "Dollars Colony JP Nagar",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.903331,
+   "lng": 77.598853,
+   "buffer_m": 100
+  },
+  {
+   "name": "Dollars Colony NS palya(BTM 2nd stage)",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.904455,
+   "lng": 77.602807,
+   "buffer_m": 200
+  },
+  {
+   "name": "Hulimavu Sri Lanka colony",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.881756,
+   "lng": 77.608253,
+   "buffer_m": 150
+  },
+  {
+   "name": "Ward no.160 near DIAT college",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.9315917,
+   "lng": 77.5129917,
+   "buffer_m": 500
+  },
+  {
+   "name": "Pattanagere main road beside r v college",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.923679,
+   "lng": 77.504071,
+   "buffer_m": 250
+  },
+  {
+   "name": "Andanappa layout doddabidarakallu",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 13.039565,
+   "lng": 77.488025,
+   "buffer_m": 200
+  },
+  {
+   "name": "Bhavani nagara doddabidarakallu",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 13.033788,
+   "lng": 77.490534,
+   "buffer_m": 250
+  },
+  {
+   "name": "Herohalli lake inlet handrahalli main road",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.990491,
+   "lng": 77.489889,
+   "buffer_m": 200
+  },
+  {
+   "name": "Mallathahalli lake inlet muddaiahna palya road",
+   "zone": "Bommanahalli Zone",
+   "level": "severe",
+   "lat": 12.962212,
+   "lng": 77.491921,
+   "buffer_m": 200
+  },
+  {
+   "name": "Shankarappa Layout to BEML gate R.R.Nagara",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.9164056,
+   "lng": 77.5225556,
+   "buffer_m": 200
+  },
+  {
+   "name": "Jawaregowdana Doddi, Bangarappa Nagara",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.9285694,
+   "lng": 77.5203306,
+   "buffer_m": 500
+  },
+  {
+   "name": "Malagala main road to Vrishabhavathi Valley",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.96595,
+   "lng": 77.5174889,
+   "buffer_m": 500
+  },
+  {
+   "name": "Lavakushanagara to Vrishabhavathi Valley",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 13.2543139,
+   "lng": 77.5173889,
+   "buffer_m": 500
+  },
+  {
+   "name": "Near Tippena Halli Govt. School",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 13.036639,
+   "lng": 77.487364,
+   "buffer_m": 300
+  },
+  {
+   "name": "Horanadu Annapurneshwari Layout Doddabidirukallu",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 13.021657,
+   "lng": 77.484496,
+   "buffer_m": 300
+  },
+  {
+   "name": "Ambedkar Nagara Ullala",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.963815,
+   "lng": 77.478921,
+   "buffer_m": 300
+  },
+  {
+   "name": "Dubasipalya Tank",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.926779,
+   "lng": 77.4954,
+   "buffer_m": 300
+  },
+  {
+   "name": "Bande Matta Kengeri",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.918535,
+   "lng": 77.477999,
+   "buffer_m": 500
+  },
+  {
+   "name": "Mysore Road Kengeri Satellite Town Main Road",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.905953,
+   "lng": 77.478994,
+   "buffer_m": 300
+  },
+  {
+   "name": "Vijayashri Layout",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.913417,
+   "lng": 77.490779,
+   "buffer_m": 200
+  },
+  {
+   "name": "Vishva Vakkaligara Maha Samsthana Mysore road",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.901002,
+   "lng": 77.466559,
+   "buffer_m": 500
+  },
+  {
+   "name": "Kempegowda nagar Ward",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.989302,
+   "lng": 77.483394,
+   "buffer_m": 200
+  },
+  {
+   "name": "Balaji Layout Ward 198 Kanakapura Road",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.876393,
+   "lng": 77.538538,
+   "buffer_m": 300
+  },
+  {
+   "name": "Raghuvanahalli at Hemmigepura ward",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.878313,
+   "lng": 77.54944,
+   "buffer_m": 250
+  },
+  {
+   "name": "Kendriya nagara ward 198",
+   "zone": "Bommanahalli Zone",
+   "level": "moderate",
+   "lat": 12.872472,
+   "lng": 77.528255,
+   "buffer_m": 300
+  },
+  {
+   "name": "Kammagondanahalli near MNTI Polytecnic",
+   "zone": "Dasarahalli Zone",
+   "level": "moderate",
+   "lat": 13.06407,
+   "lng": 77.53471,
+   "buffer_m": 500
+  },
+  {
+   "name": "Siddeswara Layout",
+   "zone": "Dasarahalli Zone",
+   "level": "moderate",
+   "lat": 13.034332,
+   "lng": 77.57271,
+   "buffer_m": 500
+  },
+  {
+   "name": "MEI layout",
+   "zone": "Dasarahalli Zone",
+   "level": "moderate",
+   "lat": 13.06087,
+   "lng": 77.50116,
+   "buffer_m": 500
+  },
+  {
+   "name": "Gundappa Layout & Belmar Layout",
+   "zone": "Dasarahalli Zone",
+   "level": "moderate",
+   "lat": 13.04681,
+   "lng": 77.50074,
+   "buffer_m": 500
+  },
+  {
+   "name": "Government School & Durgalamma Temple",
+   "zone": "Dasarahalli Zone",
+   "level": "moderate",
+   "lat": 13.01264,
+   "lng": 77.51178,
+   "buffer_m": 500
+  },
+  {
+   "name": "Aaimatha layout, Mallasandra, Bengaluru",
+   "zone": "Dasarahalli Zone",
+   "level": "moderate",
+   "lat": 13.06068,
+   "lng": 77.51178,
+   "buffer_m": 500
+  },
+  {
+   "name": "Pillappanakatte valley (KTG Roads to DWCC)",
+   "zone": "Dasarahalli Zone",
+   "level": "moderate",
+   "lat": 12.99822,
+   "lng": 77.51674,
+   "buffer_m": 500
+  },
+  {
+   "name": "Shivapura tank in ward No 41.",
+   "zone": "Dasarahalli Zone",
+   "level": "moderate",
+   "lat": 13.05796,
+   "lng": 77.60487,
+   "buffer_m": 500
+  },
+  {
+   "name": "Shambhavinagar in ward No 70",
+   "zone": "Dasarahalli Zone",
+   "level": "moderate",
+   "lat": 13.04137,
+   "lng": 77.47808,
+   "buffer_m": 500
+  }
+ ]
+}
