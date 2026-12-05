@@ -1,0 +1,25 @@
+# secrets
+.env
+*.env
+!*.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# backend runtime data
+backend/uploads/
+*.db
+*.sqlite3
+
+# frontend
+node_modules/
+frontend/dist/
+
+# model training (large files, keep out of git)
+model/data/
+model/runs/
+*.pt
+!model/best.pt
+runs/

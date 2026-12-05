@@ -1,0 +1,3 @@
+mAP50 (all): 0.680
+mAP50-95 (all): 0.383
+per-class mAP50-95: garbage=0.508 pothole=0.258
