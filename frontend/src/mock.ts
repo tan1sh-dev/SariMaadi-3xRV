@@ -5,11 +5,12 @@
 // reported here moves one step forward every STEP_MS: planned → posted → accepted →
 // before_taken → checking → paid.
 
-import type { AppState, Incident, IncidentType, Job, ReportResponse } from './api/types'
+import type { AfterResponse, AppState, Check, Incident, IncidentType, Job, ReportResponse } from './api/types'
+import { GEOFENCE_M, metres } from './lib/geo'
 import { scene } from './lib/scene'
 
 const STEP_MS = 12_000
-const KEY = 'sarimaadi.mock.v1'
+const KEY = 'sarimaadi.mock.v2'
 const CENTER: [number, number] = [12.9237, 77.4987]
 
 const FLOW: Incident['status'][] = ['open', 'planned', 'posted', 'accepted', 'before_taken', 'checking', 'paid']
@@ -45,7 +46,7 @@ function seed(): MockDb {
     blankIncident({
       id: 'i_1', type: 'drain', title: 'Blocked drain inlet', address: 'Mysore Road service lane, near bus stop',
       lat: CENTER[0] + 0.0021, lng: CENTER[1] + 0.0012, reports: 3, age_days: 2, severity: 0.8,
-      near_school: true, flood_spot: true, rain_risk: true, priority: 87, price: 600, status: 'planned',
+      near_school: true, flood_spot: true, rain_risk: true, priority: 87, price: 600, status: 'posted', job_id: 'j_1',
       why: ['Past flood spot (2020 list)', '42 mm rain forecast', 'School within 200 m'], photo: scene('drain'),
     }),
     blankIncident({
@@ -59,8 +60,20 @@ function seed(): MockDb {
       lat: CENTER[0] + 0.0032, lng: CENTER[1] - 0.0021, reports: 2, age_days: 1, severity: 0.5,
       priority: 48, price: 500, photo: scene('pothole'), why: ['2 reports'],
     }),
+    blankIncident({
+      id: 'i_4', type: 'garbage', title: 'Litter near canteen', address: 'RV University, behind the main canteen',
+      lat: CENTER[0] + 0.0004, lng: CENTER[1] + 0.0005, reports: 4, age_days: 3, severity: 0.6,
+      priority: 68, price: 450, status: 'posted', job_id: 'j_4', photo: scene('garbage'),
+      why: ['4 reports', 'Open 3 days', 'Busy walkway'],
+    }),
   ]
+  const posted = (id: string, incident_id: string, price: number): Job => ({
+    id, incident_id, price, status: 'posted', worker_id: null,
+    before_photo: null, after_photo: null, check: null, payout: null,
+  })
   const jobs: Job[] = [
+    posted('j_1', 'i_1', 600),
+    posted('j_4', 'i_4', 450),
     {
       id: 'j_2', incident_id: 'i_2', price: 450, status: 'paid', worker_id: 'w_ravi',
       before_photo: scene('garbage'), after_photo: scene('clean'),
@@ -74,7 +87,7 @@ function seed(): MockDb {
           { layer: 'ai_judgement', ok: true, detail: 'Same place, fixed (0.91)' },
         ],
       },
-      payout: { amount: 450, upi_ref: 'DEMO-UPI-4821' },
+      payout: { amount: 450, upi_ref: 'DEMO-UPI-4790' },
     },
   ]
   return {
@@ -116,15 +129,6 @@ function delay<T>(value: T, ms = 450): Promise<T> {
   return new Promise((resolve) => setTimeout(() => resolve(structuredClone(value)), ms))
 }
 
-function metres(a: [number, number], b: [number, number]): number {
-  const R = 6371000
-  const toRad = (d: number) => (d * Math.PI) / 180
-  const dLat = toRad(b[0] - a[0])
-  const dLng = toRad(b[1] - a[1])
-  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a[0])) * Math.cos(toRad(b[0])) * Math.sin(dLng / 2) ** 2
-  return 2 * R * Math.asin(Math.sqrt(h))
-}
-
 /** Move this browser's own reports along the flow, so the status screens can be seen. */
 function advance() {
   const now = Date.now()
@@ -163,6 +167,13 @@ function advance() {
       job.payout = { amount: inc.price, upi_ref: `DEMO-UPI-${4800 + db.seq}` }
     }
   }
+}
+
+function jobAndIncident(jobId: string) {
+  const job = db.state.jobs.find((j) => j.id === jobId)
+  const inc = db.state.incidents.find((i) => i.id === job?.incident_id)
+  if (!job || !inc) throw new Error('Unknown job')
+  return { job, inc }
 }
 
 function readAsDataUrl(file: Blob): Promise<string> {
@@ -234,6 +245,62 @@ export const mock = {
     }
     save()
     return delay(inc)
+  },
+
+  async accept(jobId: string, workerId: string): Promise<Job> {
+    const { job, inc } = jobAndIncident(jobId)
+    if (job.status !== 'posted') throw new Error('Job already taken')
+    job.status = inc.status = 'accepted'
+    job.worker_id = workerId
+    save()
+    return delay(job)
+  },
+
+  async before(jobId: string, form: FormData): Promise<{ ok: boolean; checks: Check[] }> {
+    const { job, inc } = jobAndIncident(jobId)
+    const d = metres([inc.lat, inc.lng], [Number(form.get('lat')), Number(form.get('lng'))])
+    const geofence: Check = { layer: 'geofence', ok: d <= GEOFENCE_M, detail: `${Math.round(d)} m from the job` }
+    if (geofence.ok) {
+      job.before_photo = await readAsDataUrl(form.get('photo') as Blob)
+      job.status = inc.status = 'before_taken'
+      save()
+    }
+    return delay({ ok: Boolean(geofence.ok), checks: [geofence] }, 900)
+  },
+
+  /** Runs the proof layers in order; once one fails the rest are skipped, like the real pipeline. */
+  async after(jobId: string, form: FormData): Promise<AfterResponse> {
+    const { job, inc } = jobAndIncident(jobId)
+    const photo = await readAsDataUrl(form.get('photo') as Blob)
+    const d = metres([inc.lat, inc.lng], [Number(form.get('lat')), Number(form.get('lng'))])
+    const layers: [Check['layer'], boolean, string][] = [
+      ['geofence', d <= GEOFENCE_M, `${Math.round(d)} m from the job`],
+      ['reuse', photo !== job.before_photo, photo === job.before_photo ? 'Same image as the before photo' : `No match among ${40 + db.seq} stored photos`],
+      ['same_scene', true, 'ORB match 0.61'],
+      ['clean', true, 'Garbage boxes: before 4, after 0'],
+      ['ai_judgement', true, 'Same place, fixed (0.91)'],
+    ]
+    const checks: Check[] = []
+    let failed = false
+    for (const [layer, ok, detail] of layers) {
+      if (failed) checks.push({ layer, ok: null, detail: 'Skipped: earlier check failed' })
+      else {
+        checks.push({ layer, ok, detail })
+        failed = !ok
+      }
+    }
+    const result: AfterResponse['result'] = failed ? 'rejected' : 'paid'
+    const payout = failed ? null : { amount: job.price, upi_ref: `DEMO-UPI-${4800 + ++db.seq}` }
+    job.check = { result, checks }
+    job.payout = payout
+    if (!failed) job.after_photo = photo
+    job.status = inc.status = result
+    db.state.record.unshift({
+      job_id: job.id, result, at: new Date().toISOString(),
+      reason: failed ? checks.find((c) => c.ok === false)!.detail : 'All 5 checks passed',
+    })
+    save()
+    return delay({ result, checks, payout }, 2600)
   },
 
   async reset(): Promise<void> {

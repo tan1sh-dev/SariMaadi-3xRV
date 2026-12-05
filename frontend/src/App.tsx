@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { api, USE_MOCK } from './api/client'
 import { LangProvider } from './i18n'
 import { ResidentApp } from './resident/ResidentApp'
+import { WorkerApp } from './worker/WorkerApp'
+import './worker/worker.css'
 
 const ROLES = ['resident', 'worker', 'officer', 'review'] as const
 type Role = (typeof ROLES)[number]
@@ -47,6 +49,8 @@ export default function App() {
         <main className="device">
           {current === 'resident' ? (
             <ResidentApp />
+          ) : current === 'worker' ? (
+            <WorkerApp />
           ) : (
             <div className="placeholder">
               <p className="eyebrow">{LABEL[current]}</p>

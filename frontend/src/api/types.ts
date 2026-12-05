@@ -91,3 +91,9 @@ export interface ReportResponse {
     transcript_en: string | null
   }
 }
+
+export interface AfterResponse {
+  result: 'paid' | 'review' | 'rejected'
+  checks: Check[]
+  payout: { amount: number; upi_ref: string } | null
+}

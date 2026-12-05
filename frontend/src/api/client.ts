@@ -1,5 +1,5 @@
 import { mock } from '../mock'
-import type { AppState, Incident, ReportResponse } from './types'
+import type { AfterResponse, AppState, Check, Incident, Job, ReportResponse } from './types'
 
 /** Mock by default; set VITE_USE_MOCK=false to talk to the FastAPI backend at /api. */
 export const USE_MOCK = import.meta.env.VITE_USE_MOCK !== 'false'
@@ -24,6 +24,15 @@ export const api = {
 
   confirm: (incidentId: string, clean: boolean): Promise<Incident> =>
     USE_MOCK ? mock.confirm(incidentId, clean) : http(`/incidents/${incidentId}/confirm`, json({ clean })),
+
+  accept: (jobId: string, workerId: string): Promise<Job> =>
+    USE_MOCK ? mock.accept(jobId, workerId) : http(`/jobs/${jobId}/accept`, json({ worker_id: workerId })),
+
+  before: (jobId: string, form: FormData): Promise<{ ok: boolean; checks: Check[] }> =>
+    USE_MOCK ? mock.before(jobId, form) : http(`/jobs/${jobId}/before`, { method: 'POST', body: form }),
+
+  after: (jobId: string, form: FormData): Promise<AfterResponse> =>
+    USE_MOCK ? mock.after(jobId, form) : http(`/jobs/${jobId}/after`, { method: 'POST', body: form }),
 
   reset: (): Promise<unknown> => (USE_MOCK ? mock.reset() : http('/demo/reset', { method: 'POST' })),
 }
